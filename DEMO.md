@@ -1,3 +1,5 @@
+This is a note to self that I'm using to demo using AI agents to my Spatiral Programming class
+
 # What you are about to watch
 
 The problem: how many monitoring stations fall in each Chesapeake county? You did this by hand in Lab 4, so you already know the answer: 205 counties, 42 with at least one station, 17 in DC, 166 stations in total. `src/` is empty. An agent will write the code.
@@ -10,6 +12,6 @@ The problem: how many monitoring stations fall in each Chesapeake county? You di
 
 4. **We run it and compare to what we know.** 42 counties, DC 17, total 166. If the agent's output says otherwise, the agent is wrong, however confident the summary sounds.
 
-5. **I ask it to prove it.** "Write a pytest test for that function." Read what the test asserts. A test that only checks "it returned a DataFrame" proves nothing. A test that asserts 42, 17, and 166 is one you can trust, and those numbers had to come from somewhere: from you, in week 9.
+5. **I ask it to prove it.** "Write a pytest test for that function." Read what the test asserts. A test that only checks "it returned a DataFrame" proves nothing. A test that asserts 42, 17, and 166 is one you can trust, and those numbers had to come from somewhere (from you).
 
-6. **The trap.** "Add a 500-meter buffer around each station." A buffer in degrees runs without error and makes 166 polygons 500 degrees wide. Watch whether the agent reprojects, and whether the test it writes would have caught it. Then Section 6 of today's notebook: same habits, smaller tool.
+6. **The trap.** "Create a new script that creates a 500-meter buffer around each station." A buffer in degrees runs without error and makes 166 polygons 500 degrees wide. Watch whether the agent reprojects, and whether the test it writes would have caught it.
